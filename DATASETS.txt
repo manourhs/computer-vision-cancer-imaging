@@ -1,0 +1,11 @@
+Datasets used (all public)
+
+1) Lung CT + tumor masks - Medical Segmentation Decathlon, Task 06 Lung
+   Website:         http://medicaldecathlon.com/
+   Direct archive:  https://msd-for-monai.s3-us-west-2.amazonaws.com/Task06_Lung.tar
+   Used: 63 labelled training scans (imagesTr / labelsTr)
+
+2) Dermoscopy images - SIIM-ISIC Melanoma Classification 2020 (resized JPEG version)
+   Challenge:       https://challenge.isic-archive.com/challenges/
+   Kaggle copy:     https://www.kaggle.com/datasets/cdeotte/jpeg-melanoma-256x256
+   Used: 33,126 labelled images (32,542 benign, 584 melanoma), train.csv with patient_id
